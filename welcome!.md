@@ -1,1 +1,0 @@
-this repository hosts the mobile implementation of the existing Durham Workforce Authority website.
